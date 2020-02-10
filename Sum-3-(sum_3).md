@@ -1,6 +1,6 @@
 # Problem: Sum 3 (sum_3)
 
-Rar the cat has 3 buckets of water (no necessarily the same size), he wants to figure out how much water he has in total. Write a program to help Rar the cat.
+Rar the cat has 3 buckets of water (not necessarily of the same size), he wants to figure out how much water he has in total. Write a program to help Rar the cat.
 
 ## Testcases and Limits
 - Time limit: 2 seconds
