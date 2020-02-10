@@ -1,3 +1,15 @@
-Welcome to the PythonGradingSystem wiki!
+# Welcome to the PythonGradingSystem wiki!
 
-This will mainly be a page for reading about the different problems here.
+This wiki contains the problem statements for the various problems that are part of the PythonGradingSystem Standard Package. The problems here are mainly introductory and algorithmic in nature.
+
+Programs written should read and write to standard input and output (i.e. using input() and print()) and should not contain unrequested information or debugging statements. Solutions are submitted by copy pasting your source code into the online portal submission form
+
+*Only Python 3 solutions are accepted.*
+
+**Test out your solutions at [https://pythongradingsystem.brandontang89.repl.co/](https://pythongradingsystem.brandontang89.repl.co/).**
+
+### List of Problems [Thus far]
+1. Hello You! (hello_you)
+2. Sum 3 (sum_3)
+3. Bracket (bracket)
+3. Bracket Ex (bracket_ex)
