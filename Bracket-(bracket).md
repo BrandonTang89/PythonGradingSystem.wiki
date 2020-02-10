@@ -1,4 +1,4 @@
-# Problem: Sum 3 (sum_3)
+# Problem: Bracket (bracket)
 
 A valid bracket sequence is defined as one that fits the following requirements.
 1. An empty string "" is valid
