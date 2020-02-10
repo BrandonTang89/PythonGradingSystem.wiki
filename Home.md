@@ -9,7 +9,7 @@ Programs written should read and write to standard input and output (i.e. using 
 **Test out your solutions at [https://pythongradingsystem.brandontang89.repl.co/](https://pythongradingsystem.brandontang89.repl.co/).**
 
 ### List of Problems [Thus far]
-1. Hello You! (hello_you)
+1. [Hello You! (hello_you)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Hello-You!-(hello_you))
 2. Sum 3 (sum_3)
 3. Bracket (bracket)
 3. Bracket Ex (bracket_ex)
