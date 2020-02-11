@@ -14,4 +14,5 @@ For speed reasons, this server may not be sandbox the execution of submissions, 
 1. [Hello You! (hello_you)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Hello-You!-(hello_you))
 2. [Sum 3 (sum_3)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Sum-3-(sum_3))
 3. [Bracket (bracket)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Bracket-(bracket))
-3. [Bracket Ex (bracket_ex)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Bracket-Ex-(bracket_ex))
+4. [Bracket Ex (bracket_ex)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Bracket-Ex-(bracket_ex))
+5. [Fibonacci (fibo)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Fibonacci-(fibo))
