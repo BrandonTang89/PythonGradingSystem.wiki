@@ -16,3 +16,4 @@ For speed reasons, this server may not be sandbox the execution of submissions, 
 3. [Bracket (bracket)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Bracket-(bracket))
 4. [Bracket Ex (bracket_ex)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Bracket-Ex-(bracket_ex))
 5. [Fibonacci (fibo)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Fibonacci-(fibo))
+6. [Sum N (sum_n)](https://github.com/BrandonTang89/PythonGradingSystem/wiki/Sum-N-(sum_n))
